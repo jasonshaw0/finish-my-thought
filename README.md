@@ -2,7 +2,11 @@
 
 Finish My Thought is a browser-only human-AI turn-based drawing game. Draw an incomplete sketch, equation, symbol, diagram, map, or other visual idea, then let Gemini take the next turn in a similar rough mouse-drawn style.
 
-Screenshot: add a screenshot here after the first GitHub Pages deployment.
+Repository: [jasonshaw0/finish-my-thought](https://github.com/jasonshaw0/finish-my-thought)
+
+Live site: [https://jasonshaw0.github.io/finish-my-thought/](https://jasonshaw0.github.io/finish-my-thought/)
+
+Screenshot: coming soon.
 
 ## Features
 
@@ -52,12 +56,9 @@ The app stores the key in `localStorage` only if you enable **Save key locally**
 
 This repo includes a GitHub Pages workflow at `.github/workflows/deploy.yml`. It builds the Vite app and deploys `dist` with GitHub Actions.
 
-For GitHub Pages:
+GitHub Pages is configured for this repository:
 
-1. Push this repo to GitHub as `finish-my-thought`.
-2. In the GitHub repo, go to **Settings** > **Pages**.
-3. Set **Source** to **GitHub Actions**.
-4. Run or wait for the deploy workflow.
-5. Open `https://<github-username>.github.io/finish-my-thought/`.
+- Repo: [jasonshaw0/finish-my-thought](https://github.com/jasonshaw0/finish-my-thought)
+- Site: [https://jasonshaw0.github.io/finish-my-thought/](https://jasonshaw0.github.io/finish-my-thought/)
 
 The Vite production base path is configured for `/finish-my-thought/`.
